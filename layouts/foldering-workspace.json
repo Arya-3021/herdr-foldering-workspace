@@ -1,0 +1,254 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "main",
+    "version": "0.1.16"
+  },
+  "type": "row",
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "block",
+      "content": {
+        "mod": "foldering-workspace",
+        "props": {
+          "role": "sidebar"
+        }
+      },
+      "size": {
+        "px": 273
+      },
+      "min": 190,
+      "max": 460,
+      "background": "#00000000",
+      "window_drag": true
+    },
+    {
+      "id": "foldering-main",
+      "type": "column",
+      "children": [
+        {
+          "id": "foldering-toolbar-row",
+          "type": "row",
+          "children": [
+            {
+              "id": "foldering-toolbar",
+              "type": "block",
+              "content": {
+                "mod": "foldering-workspace",
+                "props": {
+                  "role": "toolbar"
+                }
+              },
+              "size": {
+                "weight": 1
+              },
+              "background": "#e5e8eb",
+              "window_drag": true
+            },
+            {
+              "id": "requests-toggle",
+              "type": "block",
+              "content": {
+                "mod": "foldering-requests",
+                "props": {
+                  "role": "toggle"
+                }
+              },
+              "size": {
+                "px": 96
+              },
+              "background": "#e5e8eb"
+            }
+          ],
+          "size": {
+            "px": 40
+          },
+          "background": "#e5e8eb",
+          "divider": {
+            "width": 0,
+            "color": "border"
+          },
+          "resizable": false,
+          "window_drag": true
+        },
+        {
+          "id": "foldering-content",
+          "type": "row",
+          "children": [
+            {
+              "id": "foldering-columns",
+              "type": "row",
+              "children": [
+                {
+                  "id": "foldering-left",
+                  "type": "column",
+                  "children": [
+                    {
+                      "id": "foldering-header-left",
+                      "type": "block",
+                      "content": {
+                        "mod": "foldering-workspace",
+                        "props": {
+                          "role": "tabs",
+                          "side": "left"
+                        }
+                      },
+                      "size": {
+                        "px": 38
+                      }
+                    },
+                    {
+                      "id": "foldering-body-left",
+                      "type": "block",
+                      "content": {
+                        "mod": "foldering-workspace",
+                        "props": {
+                          "role": "empty",
+                          "side": "left"
+                        }
+                      }
+                    }
+                  ],
+                  "size": {
+                    "weight": 1
+                  },
+                  "border": {
+                    "width": 0,
+                    "color": "#c6cdd5"
+                  },
+                  "focus": {
+                    "border": {
+                      "width": 0,
+                      "color": "#6d9de5"
+                    }
+                  },
+                  "resizable": false
+                }
+              ],
+              "size": {
+                "weight": 1
+              },
+              "min": 400,
+              "divider": {
+                "width": 1,
+                "color": "border"
+              }
+            },
+            {
+              "id": "requests-panel",
+              "type": "column",
+              "children": [
+                {
+                  "id": "requests",
+                  "type": "block",
+                  "content": {
+                    "mod": "foldering-requests"
+                  }
+                }
+              ],
+              "size": {
+                "px": 260
+              },
+              "min": 300,
+              "max": 720,
+              "hidden": true,
+              "background": "#ffffff"
+            },
+            {
+              "id": "foldering-preview",
+              "type": "row",
+              "children": [
+                {
+                  "id": "foldering-files",
+                  "type": "block",
+                  "content": {
+                    "mod": "foldering-files"
+                  },
+                  "size": {
+                    "px": 220
+                  },
+                  "min": 180,
+                  "max": 340,
+                  "hidden": true,
+                  "background": "#ffffff"
+                },
+                {
+                  "id": "foldering-document",
+                  "type": "block",
+                  "content": {
+                    "mod": "foldering-document",
+                    "props": {}
+                  },
+                  "size": {
+                    "weight": 1
+                  },
+                  "min": 320,
+                  "max": 1000,
+                  "hidden": true,
+                  "background": "#ffffff"
+                }
+              ],
+              "size": {
+                "weight": 1.2000000476837158
+              },
+              "min": 320,
+              "max": 1000,
+              "hidden": true,
+              "divider": {
+                "width": 1,
+                "color": "border"
+              }
+            }
+          ],
+          "divider": {
+            "width": 1,
+            "color": "border"
+          }
+        },
+        {
+          "id": "foldering-status",
+          "type": "block",
+          "content": {
+            "mod": "foldering-workspace",
+            "props": {
+              "role": "status"
+            }
+          },
+          "size": {
+            "px": 25
+          },
+          "background": "#e5e8eb"
+        }
+      ],
+      "background": "#ffffff",
+      "resizable": false
+    }
+  ],
+  "background": "#00000000",
+  "theme": {
+    "light": "paper",
+    "dark": "graphite"
+  },
+  "colors": {
+    "background": "#ffffff00",
+    "canvas": "#00000000"
+  },
+  "terminal_padding": [
+    10,
+    10
+  ],
+  "terminal_opacity": 1,
+  "divider": {
+    "width": 1,
+    "color": "border"
+  },
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    15
+  ],
+  "preview": "layouts/foldering-workspace.svg",
+  "toast": "foldering-toast",
+  "window_blur": true
+}

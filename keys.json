@@ -1,0 +1,33 @@
+{
+  "layout:foldering-workspace": {
+    "cmd-t": "foldering-workspace.new",
+    "cmd-d": "foldering-workspace.split",
+    "cmd-shift-d": "foldering-workspace.split-down",
+    "cmd-w": "foldering-workspace.close",
+    "cmd-shift-w": "foldering-workspace.close",
+    "ctrl-tab": "foldering-workspace.next",
+    "ctrl-shift-tab": "foldering-workspace.prev",
+    "cmd-shift-]": "foldering-workspace.next",
+    "cmd-shift-[": "foldering-workspace.prev",
+    "cmd-alt-left": "foldering-workspace.left",
+    "cmd-alt-right": "foldering-workspace.right",
+    "cmd-alt-shift-left": "foldering-workspace.move-left",
+    "cmd-alt-shift-right": "foldering-workspace.move-right",
+    "cmd-shift-enter": "foldering-workspace.zoom",
+    "f2": "foldering-workspace.rename",
+    "cmd-1": "foldering-workspace.select-1",
+    "cmd-2": "foldering-workspace.select-2",
+    "cmd-3": "foldering-workspace.select-3",
+    "cmd-4": "foldering-workspace.select-4",
+    "cmd-5": "foldering-workspace.select-5",
+    "cmd-6": "foldering-workspace.select-6",
+    "cmd-7": "foldering-workspace.select-7",
+    "cmd-8": "foldering-workspace.select-8",
+    "cmd-9": "foldering-workspace.select-9",
+    "cmd-shift-e": "foldering-workspace.files",
+    "cmd-alt-up": "foldering-workspace.up",
+    "cmd-alt-down": "foldering-workspace.down",
+    "cmd-alt-shift-up": "foldering-workspace.move-up",
+    "cmd-alt-shift-down": "foldering-workspace.move-down"
+  }
+}
